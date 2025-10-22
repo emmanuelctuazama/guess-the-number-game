@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guess the Game</title>
+
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <main class="container" aria-labelledby="main-title">
+    <h1 id="main-title" class="title">"GUESS THE NUMBER" GAME!</h1>
+    <p class="subtitle">I'm thinking of a number between 1–100</p>
+
+    <form id="guess-form" class="controls" novalidate>
+      <div class="input-wrap">
+        <label for="guess" class="visually-hidden"></label>
+        <input id="guess" name="guess" type="number" inputmode="numeric" min="1" max="100"
+               placeholder="Enter your guess" aria-describedby="hint" />
+               <button id="submit-btn" class="btn submit" type="submit" aria-label="Submit guess">Submit Guess</button>
+      </div>
+
+       
+    </form>
+
+    <div id="status" class="status" role="status" aria-live="polite">
+      <div class="attempts">Attempt: <span id="attempt-count"></span></div>
+      <div class="message" id="message">Previous Guesses: 
+        <span id="prev-list"></span>
+    </div>
+    </div>
+
+    <button id="reset-btn" class="btn reset" type="button">Reset Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

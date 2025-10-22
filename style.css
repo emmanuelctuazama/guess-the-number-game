@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 20px;
+    background-color: rgb(218, 219, 154);
+}
+
+.title {
+    color: blue;
+}
+
+main {
+    text-align: center;
+}
+
+#guess {
+    height: 30px;
+    width: 200px;
+}
+
+.attempts, #message {
+    margin-bottom: 20px;
+}
+
+.message {
+    color: rgb(38, 10, 49)
+}
+
+.previousGuesses {
+    font-weight: bold;
+    margin-bottom: 45px;
+}
+
+button {
+    height: 30px;
+    cursor: pointer;
+}
+
+#reset-btn {
+    color: #E21616;
+}
